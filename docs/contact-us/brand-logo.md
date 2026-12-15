@@ -7,15 +7,15 @@ import CustomCard from '../../src/components/CustomCard'
 
 # Brand & Logo
 
-Guidlines and downloadable assets like the UXUY logo
+Guidelines and downloadable assets like the UXUY logo
 
 #### Introduction
 
-The UXUY log download can be found at the bottom of this page, but please make sure you have read the guidlines first. You can use UXUY's Brand Assets when you are:
+The UXUY logo download can be found at the bottom of this page, but please make sure you have read the guidelines first. You can use UXUY's Brand Assets when you are:
 
-- referring to our produts and services
+- referring to our products and services
 - Linking to our official site or products, such as `Trade on UXUY`
-- Announcing an official partnership if and only if your have official approval by a qulified member of the UXUY team
+- Announcing an official partnership if and only if you have official approval by a qualified member of the UXUY team
 
 #### DO
 
