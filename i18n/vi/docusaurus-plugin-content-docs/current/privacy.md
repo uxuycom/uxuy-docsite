@@ -15,6 +15,10 @@ Nếu bạn là người dùng của Ứng dụng, chúng tôi có thể thu th�
 
 ## Thông tin được thu thập tự động thông qua Dịch vụ
 
+**Trao đổi trong nhóm trò chuyện**
+
+Chúng tôi có thể thu thập, lưu trữ và xử lý tin nhắn trong nhóm trò chuyện cùng siêu dữ liệu liên quan để tạo thuận lợi cho việc trao đổi trong nhóm, phân tích hoạt động vận hành và đánh giá mức độ hoạt động cũng như sự tham gia của người dùng. Chúng tôi cũng có thể sử dụng các cơ chế tự động sàng lọc nội dung và phát hiện từ khóa để nhận diện tin nhắn rác, nội dung lừa đảo, xúc phạm hoặc các nội dung bị cấm khác, đồng thời bảo vệ tính bảo mật và toàn vẹn của Dịch vụ. Chúng tôi sẽ áp dụng các biện pháp bảo vệ phù hợp về kỹ thuật và tổ chức để ngăn chặn việc truy cập, sử dụng hoặc tiết lộ trái phép thông tin này. Chúng tôi chỉ lưu giữ thông tin này trong khoảng thời gian cần thiết một cách hợp lý để thực hiện các mục đích nêu trên hoặc trong thời hạn mà pháp luật hiện hành yêu cầu.
+
 Chúng tôi tự động thu thập thông tin về bạn khi bạn sử dụng Dịch vụ. Nếu bạn truy cập Dịch vụ thông qua thiết bị di động, chúng tôi có thể xác định được vị trí chung của thiết bị di động của bạn. Chúng tôi sẽ thu thập các thông tin bao gồm nhưng không giới hạn ở: nhãn hiệu, kiểu máy, hệ điều hành, độ phân giải, kích thước màn hình, phiên bản hệ thống, cài đặt Bluetooth, kết nối internet của thiết bị di động của bạn, Android Advertising ID của thiết bị di động, địa chỉ IP của bạn, mã quốc gia di động của bạn và danh tính của bạn. Chúng tôi cũng sẽ yêu cầu quyền truy cập vào ảnh, phương tiện và tệp của bạn, camera của thiết bị, thông tin kết nối Wi-Fi và ID thiết bị của bạn.
 
 Bạn có thể hạn chế lượng thông tin được thu thập từ thiết bị của mình (máy tính, điện thoại hoặc máy tính bảng) bằng cách điều chỉnh cài đặt trên thiết bị di động của bạn.

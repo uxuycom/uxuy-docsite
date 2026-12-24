@@ -15,6 +15,10 @@ Si usted es usuario de la App, podemos recopilar la información que nos proporc
 
 ## Información recopilada automáticamente a través de los Servicios
 
+**Comunicaciones en chats grupales**
+
+Podemos recopilar, almacenar y tratar los mensajes de los chats grupales y los metadatos asociados para facilitar la comunicación en grupo, realizar análisis operativos y evaluar la actividad y el grado de participación de los usuarios. También podemos utilizar mecanismos automatizados de revisión de contenidos y detección de palabras clave para identificar mensajes no deseados, contenidos fraudulentos, abusivos o prohibidos por otros motivos y proteger la seguridad e integridad de nuestros Servicios. Aplicaremos medidas técnicas y organizativas adecuadas para evitar el acceso, el uso o la divulgación no autorizados de esta información y solo la conservaremos durante el tiempo que sea razonablemente necesario para cumplir los fines indicados anteriormente o durante el plazo que exija la legislación aplicable.
+
 Recopilamos automáticamente información sobre usted cuando utiliza los Servicios. Si accede al Servicio a través de un dispositivo móvil, es posible que podamos identificar la ubicación general de su dispositivo móvil. Recopilaremos información que incluye, entre otras: la marca, el modelo, el sistema operativo, la resolución, el tamaño de pantalla, la versión del sistema y la configuración de Bluetooth de su dispositivo móvil, su conexión a internet, el Android Advertising ID de su dispositivo móvil, su dirección IP, su código de país móvil y su identidad. También solicitaremos acceso a sus fotos, medios y archivos, a la cámara de su dispositivo, a la información de su conexión Wi-Fi y al identificador de su dispositivo.
 
 Es posible que pueda limitar la cantidad de información que su dispositivo (ordenador, teléfono o tableta) comparte con nosotros ajustando la configuración de su dispositivo móvil.

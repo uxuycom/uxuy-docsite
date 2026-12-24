@@ -15,6 +15,10 @@ If you are a user of the App, we may collect information that you provide to us 
 
 ## Information Automatically Collected Through the Services
 
+**Group Chat Communications**
+
+We may collect, store and process group chat messages and associated metadata to facilitate group communications, conduct operational analytics and assess user activity and engagement. We may also employ automated content screening and keyword detection mechanisms to identify spam, fraud, abusive or otherwise prohibited content, and to safeguard the security and integrity of our Services. Such information will be subject to appropriate technical and organisational safeguards against unauthorised access, use or disclosure, and retained only for as long as reasonably necessary to fulfil the purposes set out above or as required by applicable law.
+
 We automatically collect information about you when you use the Services. If you access the Service through a mobile device, we may be able to identify the general location of your mobile device. We will collect information including, but not limited to: your mobile device's brand, model, operating system, resolution, screen size, system version, Bluetooth settings, internet connection, mobile device's Android Advertising ID, your IP address, your mobile country code, and your identity. We will also request access to your photos, media and files, your device's camera, your Wi-Fi connection information and your device ID.
 
 You may be able to limit the amount of information collected from your device (computer, phone, or tablet) with us by adjusting your mobile device's settings.
