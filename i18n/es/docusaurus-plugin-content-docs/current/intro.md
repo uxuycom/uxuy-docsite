@@ -4,7 +4,7 @@ title: Descripción general del producto
 sidebar_label: Descripción general del producto
 sidebar_position: 1
 slug: /
-description: UXUY es una plataforma de trading on-chain nativa en stablecoins, incubada por Binance Labs y con inversión de YZi Labs, donde una sola cuenta permite operar criptoactivos, contratos perpetuos, acciones y RWA.
+description: UXUY — Invierte en todo con stablecoins
 keywords: [UXUY, exchange descentralizado, DEX, stablecoin, contratos perpetuos, RWA, GasLess, cross-chain]
 ---
 
@@ -12,9 +12,11 @@ keywords: [UXUY, exchange descentralizado, DEX, stablecoin, contratos perpetuos,
 
 ## Qué es UXUY
 
-UXUY es una plataforma de trading on-chain nativa en stablecoins, **incubada por Binance Labs y con inversión de YZi Labs**. Utilizando únicamente stablecoins, los usuarios pueden operar criptoactivos, contratos perpetuos, acciones y activos del mundo real (RWA) desde una misma cuenta y una misma interfaz, sin necesidad de cambiar manualmente entre múltiples redes, monederos, puentes cross-chain y protocolos de trading.
+**Invierte en todo con stablecoins**
 
-UXUY integra cuentas de contrato inteligente, GasLess, enrutamiento cross-chain y liquidación on-chain en una experiencia unificada, materializando la visión de **«comprar de todo con U»** mediante stablecoins. La selección de la cadena, la gestión del gas y el enrutamiento cross-chain se realizan automáticamente por el protocolo en segundo plano, mientras que cada registro de operación permanece siempre verificable públicamente on-chain.
+UXUY es una plataforma de trading on-chain nativa en stablecoins. Utilizando únicamente stablecoins, los usuarios pueden operar criptoactivos, contratos perpetuos, acciones y activos del mundo real (RWA) desde una misma cuenta y una misma interfaz, sin necesidad de cambiar manualmente entre múltiples redes, monederos, puentes cross-chain y protocolos de trading.
+
+UXUY integra cuentas de contrato inteligente, GasLess, enrutamiento cross-chain y liquidación on-chain en una experiencia unificada. La selección de la cadena, la gestión del gas y el enrutamiento cross-chain se realizan automáticamente por el protocolo en segundo plano, mientras que cada registro de operación permanece siempre verificable públicamente on-chain.
 
 Los traders pueden gestionar sus activos y acceder a distintos tipos de mercados desde la interfaz unificada de la aplicación UXUY o de la versión web.
 

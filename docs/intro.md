@@ -4,7 +4,7 @@ title: Product Overview
 sidebar_label: Product Overview
 sidebar_position: 1
 slug: /
-description: UXUY is a stablecoin-native onchain trading platform incubated by Binance Labs and backed by YZi Labs, where a single account gives access to crypto assets, perpetual contracts, equities and RWA.
+description: UXUY — Invest in Everything with Stablecoins
 keywords: [UXUY, decentralized exchange, DEX, stablecoin, perpetual contracts, RWA, GasLess, cross-chain]
 ---
 
@@ -12,9 +12,11 @@ keywords: [UXUY, decentralized exchange, DEX, stablecoin, perpetual contracts, R
 
 ## What Is UXUY
 
-UXUY is a stablecoin-native onchain trading platform **incubated by Binance Labs and backed by YZi Labs**. Using stablecoins alone, users can trade crypto assets, perpetual contracts, equities and real-world assets (RWA) within a single account and a single interface, without manually switching between multiple networks, wallets, bridges and trading protocols.
+**Invest in Everything with Stablecoins**
 
-UXUY brings smart contract accounts, GasLess, cross-chain routing and onchain settlement together into one unified experience, realizing the vision of **"Buy Everything with U"**. Chain selection, gas management and cross-chain routing are handled automatically by the protocol in the background, while every transaction record remains publicly verifiable onchain.
+UXUY is an onchain trading platform built for stablecoins. Using stablecoins alone, users can trade crypto assets, perpetual contracts, equities and real-world assets (RWA) within a single account and a single interface, without manually switching between multiple networks, wallets, bridges and trading protocols.
+
+UXUY brings smart contract accounts, GasLess, cross-chain routing and onchain settlement together into one unified experience. Chain selection, gas management and cross-chain routing are handled automatically by the protocol in the background, while every transaction record remains publicly verifiable onchain.
 
 Traders can manage assets and access different types of trading markets through the unified interface in the UXUY App or on the web.
 

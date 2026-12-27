@@ -7,7 +7,7 @@ const darkCodeTheme = require("prism-react-renderer/themes/dracula");
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: "UXUY Docs",
-  tagline: "Follow the Smart Money",
+  tagline: "Invest in Everything with Stablecoins",
   favicon: "img/favicon.ico",
   trailingSlash: true,
   noIndex: false,
