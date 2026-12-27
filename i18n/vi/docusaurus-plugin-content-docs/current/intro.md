@@ -4,7 +4,7 @@ title: Tổng quan sản phẩm
 sidebar_label: Tổng quan sản phẩm
 sidebar_position: 1
 slug: /
-description: UXUY là nền tảng giao dịch on-chain thuần stablecoin được Binance Labs ươm mầm và YZi Labs đầu tư, chỉ với một tài khoản là có thể giao dịch tài sản mã hóa, hợp đồng vĩnh cửu, cổ phiếu và RWA.
+description: UXUY — Đầu tư vào mọi thứ bằng stablecoin
 keywords: [UXUY, sàn giao dịch phi tập trung, DEX, stablecoin, hợp đồng vĩnh cửu, RWA, GasLess, xuyên chuỗi]
 ---
 
@@ -12,9 +12,11 @@ keywords: [UXUY, sàn giao dịch phi tập trung, DEX, stablecoin, hợp đồn
 
 ## UXUY là gì
 
-UXUY là nền tảng giao dịch on-chain thuần stablecoin được **Binance Labs ươm mầm và YZi Labs đầu tư**. Người dùng chỉ cần sử dụng stablecoin là có thể giao dịch tài sản mã hóa, hợp đồng vĩnh cửu, cổ phiếu và tài sản thế giới thực (RWA) trong cùng một tài khoản, cùng một giao diện, không cần chuyển đổi thủ công giữa nhiều mạng, ví, cầu nối xuyên chuỗi và giao thức giao dịch.
+**Đầu tư vào mọi thứ bằng stablecoin**
 
-UXUY hợp nhất tài khoản hợp đồng thông minh, GasLess, định tuyến xuyên chuỗi và thanh toán on-chain thành một trải nghiệm thống nhất, hiện thực hóa tầm nhìn **“Dùng U mua mọi thứ”** của stablecoin. Việc lựa chọn chuỗi, quản lý Gas và định tuyến xuyên chuỗi đều được giao thức tự động xử lý ở phía sau, trong khi mọi bản ghi giao dịch luôn có thể được kiểm chứng công khai on-chain.
+UXUY là nền tảng giao dịch on-chain thuần stablecoin. Người dùng chỉ cần sử dụng stablecoin là có thể giao dịch tài sản mã hóa, hợp đồng vĩnh cửu, cổ phiếu và tài sản thế giới thực (RWA) trong cùng một tài khoản, cùng một giao diện, không cần chuyển đổi thủ công giữa nhiều mạng, ví, cầu nối xuyên chuỗi và giao thức giao dịch.
+
+UXUY hợp nhất tài khoản hợp đồng thông minh, GasLess, định tuyến xuyên chuỗi và thanh toán on-chain thành một trải nghiệm thống nhất. Việc lựa chọn chuỗi, quản lý Gas và định tuyến xuyên chuỗi đều được giao thức tự động xử lý ở phía sau, trong khi mọi bản ghi giao dịch luôn có thể được kiểm chứng công khai on-chain.
 
 Nhà giao dịch có thể quản lý tài sản và truy cập các loại thị trường giao dịch khác nhau trong giao diện thống nhất trên UXUY App hoặc bản Web.
 

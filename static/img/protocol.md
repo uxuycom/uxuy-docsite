@@ -23,7 +23,7 @@ We believe that stablecoin-centric bridges are the most efficient means to achie
 
 ## Cross-Chain
 
-The UXUY protocol supports multiple chains, including but not limited to Ethereum mainnet, Binance Smart Chain, Polygon, Fantom, Arbitrum, Optimism, Avalanche, and Tron. We are continuously expanding our supported chains.
+The UXUY protocol supports multiple chains, including but not limited to Ethereum mainnet, BNB Smart Chain, Polygon, Fantom, Arbitrum, Optimism, Avalanche, and Tron. We are continuously expanding our supported chains.
 
 At UXUY, we firmly believe in the potential of multi-chain solutions. We anticipate that thousands of assets will be issued on different chains every day in the future. By providing a reliable and secure protocol that supports a wide range of chains, we enable you to access a broader choice of assets and harness the explosive growth of decentralized finance. Experience the power of UXUY and prepare your crypto ventures for the upcoming era of multi-chain.
 
